@@ -1,0 +1,1 @@
+{"identifier":"N03","category":"政策区域","subCategory":"行政地域","dataName":"行政区域","geometry":["ポリゴン"],"latestYear":2026,"publicationDate":"","fields":[{"name":"都道府県名","code":"N03_001"},{"name":"北海道の振興局名","code":"N03_002"},{"name":"群名","code":"N03_003"},{"name":"市区町村名","code":"N03_004"},{"name":"政令指定都市の行政区域名","code":"N03_005"},{"name":"全国地方公共団体コード","code":"N03_007"}]}

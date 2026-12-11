@@ -1,0 +1,30 @@
+{
+  "identifier": "DurationRank",
+  "description": "浸水継続時間ランク（A31a）",
+  "source": "MLIT KSJ",
+  "version": "2025",
+  "codes": [
+    {
+      "code": "1",
+      "name": "12時間未満"
+    },
+    {
+      "code": "2",
+      "name": "12〜24時間"
+    },
+    {
+      "code": "3",
+      "name": "24〜48時間"
+    },
+    {
+      "code": "4",
+      "name": "48〜72時間"
+    },
+    {
+      "code": "5",
+      "name": "72時間以上"
+    }
+  ],
+  "publicationDate": "",
+  "generatedAt": "2026-06-30T18:08:00"
+}

@@ -1,0 +1,14 @@
+{
+  "identifier": "W09",
+  "description": "湖沼（W09）専用コードリスト参照定義",
+  "source": "MLIT KSJ",
+  "version": "2025",
+  "codeLists": {
+    "municipalityCode": {
+      "description": "行政区域コード（共通コードリスト）",
+      "ref": "AdministrativeAreaCode.json"
+    }
+  },
+  "publicationDate": "",
+  "generatedAt": "2026-06-30T07:13:10.054Z"
+}

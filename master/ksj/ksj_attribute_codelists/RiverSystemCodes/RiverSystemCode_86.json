@@ -1,0 +1,54 @@
+{
+  "identifier": "RiverSystemCode_86",
+  "description": "���n�R�[�h�i�ߋE�n�������ǊǓ��j",
+  "administrator": {
+    "code": "86",
+    "name": "�ߋE�n��������"
+  },
+  "source": "MLIT KSJ",
+  "version": "2025",
+  "codes": [
+    {
+      "code": "860601",
+      "name": "�V�{�쐅�n"
+    },
+    {
+      "code": "860602",
+      "name": "�I�̐쐅�n"
+    },
+    {
+      "code": "860603",
+      "name": "��a�쐅�n"
+    },
+    {
+      "code": "860604",
+      "name": "���쐅�n"
+    },
+    {
+      "code": "860605",
+      "name": "���Ð쐅�n"
+    },
+    {
+      "code": "860606",
+      "name": "�K�ې쐅�n"
+    },
+    {
+      "code": "860607",
+      "name": "�㓪���쐅�n"
+    },
+    {
+      "code": "860608",
+      "name": "�k�쐅�n"
+    },
+    {
+      "code": "860609",
+      "name": "�R�ǐ쐅�n"
+    },
+    {
+      "code": "860610",
+      "name": "�~�R�쐅�n"
+    }
+  ],
+  "publicationDate": "",
+  "generatedAt": "2026-06-30T07:13:10.054Z"
+}

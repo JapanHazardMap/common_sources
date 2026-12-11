@@ -1,0 +1,35 @@
+{
+  "identifier": "A54",
+  "description": "大規模盛土造成地（A54）専用コードリスト",
+  "source": "MLIT KSJ",
+  "version": "2021",
+  "codeLists": {
+    "embankmentType": {
+      "description": "盛土区分コード",
+      "codes": [
+        {
+          "code": "1",
+          "name": "谷埋め型"
+        },
+        {
+          "code": "2",
+          "name": "腹付け型"
+        },
+        {
+          "code": "9",
+          "name": "区分なし"
+        }
+      ]
+    },
+    "prefectureCode": {
+      "description": "都道府県コード（共通コードリスト）",
+      "ref": "PrefectureCode.json"
+    },
+    "municipalityCode": {
+      "description": "行政区域コード（共通コードリスト）",
+      "ref": "AdministrativeAreaCode.json"
+    }
+  },
+  "publicationDate": "",
+  "generatedAt": "2026-06-30T07:13:10.054Z"
+}

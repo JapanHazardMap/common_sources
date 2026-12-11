@@ -1,0 +1,1 @@
+{"identifier":"A53","category":"政策区域","subCategory":"災害・防災","dataName":"多段階浸水想定","geometry":["ポリゴン"],"latestYear":2025,"publicationDate":"","fields":[{"name":"水系コード","code":"A53_001"},{"name":"水系名","code":"A53_002"},{"name":"浸水深ランク（3段階）","code":"A53_003"},{"name":"浸水深ランク（6段階）","code":"A53_004"},{"name":"降雨規模","code":"A53_005"}]}

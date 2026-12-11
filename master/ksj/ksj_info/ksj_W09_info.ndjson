@@ -1,0 +1,1 @@
+{"identifier":"W09","category":"国土（水・土地）","subCategory":"水域","dataName":"湖沼","geometry":["ポリゴン"],"latestYear":2005,"publicationDate":"","fields":[{"name":"湖沼名","code":"W09_001"},{"name":"行政区域","code":"W09_002"},{"name":"最大水深","code":"W09_003"},{"name":"水面標高","code":"W09_004"}]}

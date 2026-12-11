@@ -1,0 +1,46 @@
+{
+  "identifier": "RiverSystemCode_83",
+  "description": "���n�R�[�h�i�֓��n�������ǊǓ��j",
+  "administrator": {
+    "code": "83",
+    "name": "�֓��n��������"
+  },
+  "source": "MLIT KSJ",
+  "version": "2025",
+  "codes": [
+    {
+      "code": "830301",
+      "name": "�v���쐅�n"
+    },
+    {
+      "code": "830302",
+      "name": "�߉ϐ쐅�n"
+    },
+    {
+      "code": "830303",
+      "name": "�����쐅�n"
+    },
+    {
+      "code": "830304",
+      "name": "�r�쐅�n"
+    },
+    {
+      "code": "830305",
+      "name": "�����쐅�n"
+    },
+    {
+      "code": "830306",
+      "name": "�ߌ��쐅�n"
+    },
+    {
+      "code": "830307",
+      "name": "���͐쐅�n"
+    },
+    {
+      "code": "830308",
+      "name": "�x�m�쐅�n"
+    }
+  ],
+  "publicationDate": "",
+  "generatedAt": "2026-06-30T07:13:10.054Z"
+}

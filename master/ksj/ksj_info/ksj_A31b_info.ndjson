@@ -1,0 +1,1 @@
+{"identifier":"A31b","category":"政策区域","subCategory":"災害・防災","dataName":"洪水浸水想定区域","geometry":["ポリゴン"],"latestYear":2025,"publicationDate":"","fields":[{"name":"浸水深ランク","code":"A31b_101"},{"name":"浸水深ランク","code":"A31b_201"},{"name":"浸水継続時間ランク","code":"A31b_301"},{"name":"危険区域区分","code":"A31b_401"}]}

@@ -1,0 +1,1 @@
+{"identifier":"A54","category":"国土（水・土地）","subCategory":"地形","dataName":"大規模盛土造成地","geometry":["ポリゴン"],"latestYear":2023,"publicationDate":"","fields":[{"name":"盛土区分","code":"A54_001"},{"name":"都道府県コード","code":"A54_002"},{"name":"都道府県名","code":"A54_003"},{"name":"市区町村コード","code":"A54_004"},{"name":"市区町村名","code":"A54_005"},{"name":"盛土番号","code":"A54_006"}]}

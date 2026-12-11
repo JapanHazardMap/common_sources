@@ -1,0 +1,1 @@
+{"identifier":"N11","category":"交通","subCategory":"交通","dataName":"ヘリポート","geometry":["ポイント"],"latestYear":2013,"publicationDate":"","fields":[{"name":"名称","code":"N11_001"},{"name":"航空法分類","code":"N11_002"},{"name":"地域防災計画分類","code":"N11_003"},{"name":"都道府県コード","code":"N11_004"},{"name":"所在地","code":"N11_005"},{"name":"管理者名","code":"N11_006"},{"name":"滑走路面積","code":"N11_007"}]}

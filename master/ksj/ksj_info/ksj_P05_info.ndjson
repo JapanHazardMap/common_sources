@@ -1,0 +1,1 @@
+{"identifier":"P05","category":"地域","subCategory":"施設","dataName":"市町村役場等及び公的集会施設","geometry":["ポイント"],"latestYear":2022,"publicationDate":"","fields":[{"name":"行政区域コード","code":"P05_001"},{"name":"施設分類","code":"P05_002"},{"name":"名称","code":"P05_003"},{"name":"所在地","code":"P05_004"}]}

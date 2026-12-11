@@ -1,0 +1,22 @@
+{
+  "identifier": "HazardousAreaClassificationCode",
+  "description": "危険区域区分コード（A31a）",
+  "source": "MLIT KSJ",
+  "version": "2025",
+  "codes": [
+    {
+      "code": "1",
+      "name": "危険区域"
+    },
+    {
+      "code": "2",
+      "name": "特別危険区域"
+    },
+    {
+      "code": "9",
+      "name": "不明"
+    }
+  ],
+  "publicationDate": "",
+  "generatedAt": "2026-06-30T18:09:00"
+}

@@ -1,0 +1,34 @@
+{
+  "identifier": "WaterDepthRank6Levels",
+  "description": "浸水深ランク（6段階） A31a",
+  "source": "MLIT KSJ",
+  "version": "2025",
+  "codes": [
+    {
+      "code": "1",
+      "name": "0〜0.5m未満（ごく浅い）"
+    },
+    {
+      "code": "2",
+      "name": "0.5〜3.0m未満（1階浸水）"
+    },
+    {
+      "code": "3",
+      "name": "3.0〜5.0m未満（2階浸水）"
+    },
+    {
+      "code": "4",
+      "name": "5.0〜10.0m未満（2階以上浸水）"
+    },
+    {
+      "code": "5",
+      "name": "10.0〜20.0m未満（大規模浸水）"
+    },
+    {
+      "code": "6",
+      "name": "20.0m以上"
+    }
+  ],
+  "publicationDate": "",
+  "generatedAt": "2026-06-30T18:07:00"
+}

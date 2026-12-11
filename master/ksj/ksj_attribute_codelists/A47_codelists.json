@@ -1,0 +1,18 @@
+{
+  "identifier": "A47",
+  "description": "急傾斜地崩壊危険区域（A47）専用コードリスト",
+  "source": "MLIT KSJ",
+  "version": "2021",
+  "codeLists": {
+    "prefectureCode": {
+      "description": "都道府県コード（共通コードリスト）",
+      "ref": "PrefectureCode.json"
+    },
+    "municipalityCode": {
+      "description": "行政区域コード（共通コードリスト）",
+      "ref": "AdministrativeAreaCode.json"
+    }
+  },
+  "publicationDate": "",
+  "generatedAt": "2026-07-01T01:37:00+09:00"
+}

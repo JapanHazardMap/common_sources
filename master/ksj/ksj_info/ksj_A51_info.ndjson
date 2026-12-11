@@ -1,0 +1,1 @@
+{"identifier":"A51","category":"政策区域","subCategory":"災害・防災","dataName":"雨水出水浸水想定区域","geometry":["ポリゴン"],"latestYear":2025,"publicationDate":"","fields":[{"name":"都道府県名","code":"A51_001"},{"name":"都道府県コード","code":"A51_002"},{"name":"市町村名","code":"A51_003"},{"name":"市町村コード","code":"A51_004"},{"name":"浸水深の区分","code":"A51_004"}]}

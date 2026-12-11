@@ -1,0 +1,13 @@
+{
+  "identifier": "A49",
+  "description": "高潮浸水想定区域（A49）コードリスト定義",
+  "source": "MLIT KSJ",
+  "version": "2024",
+  "codeLists": {
+    "prefectureCode": {
+      "description": "都道府県コード（JIS X 0401）",
+      "ref": "PrefectureCode.json"
+    }
+  },
+  "generatedAt": "2026-07-01T01:43:00+09:00"
+}

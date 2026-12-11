@@ -1,0 +1,18 @@
+{
+  "identifier": "A51",
+  "description": "雨水出水（内水）浸水想定区域（A51）専用コードリスト参照定義",
+  "source": "MLIT KSJ",
+  "version": "2025",
+  "codeLists": {
+    "prefectureCode": {
+      "description": "都道府県コード（共通コードリスト）",
+      "ref": "PrefectureCode.json"
+    },
+    "municipalityCode": {
+      "description": "行政区域コード（共通コードリスト）",
+      "ref": "AdministrativeAreaCode.json"
+    }
+  },
+  "publicationDate": "",
+  "generatedAt": "2026-06-30T07:13:10.054Z"
+}

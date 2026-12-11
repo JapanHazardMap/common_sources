@@ -1,0 +1,26 @@
+{
+  "identifier": "A31a",
+  "description": "洪水浸水想定区域（河川単位）専用コードリスト参照定義",
+  "source": "MLIT KSJ",
+  "version": "2025",
+  "codeLists": {
+    "administratorType": {
+      "description": "河川管理者コード（作成種別コード）",
+      "reference": "CreatingTypeCd.json"
+    },
+    "depthRank": {
+      "description": "浸水深ランクコード",
+      "reference": "WaterDepthRank6Levels.json"
+    },
+    "durationRank": {
+      "description": "浸水継続時間ランクコード",
+      "reference": "DurationRank.json"
+    },
+    "hazardZone": {
+      "description": "危険区域区分コード",
+      "reference": "HazardousAreaClassificationCode.json"
+    }
+  },
+  "publicationDate": "",
+  "generatedAt": "2026-07-01T01:52:00+09:00"
+}

@@ -1,0 +1,36 @@
+{
+  "identifier": "A48",
+  "description": "災害危険区域（A48）専用コードリスト",
+  "source": "MLIT KSJ",
+  "version": "2021",
+  "codeLists": {
+    "municipalityCode": {
+      "description": "行政区域コード（共通コードリスト）",
+      "ref": "AdministrativeAreaCode.json"
+    },
+    "designatorType": {
+      "description": "指定主体区分コード",
+      "codes": [
+        { "code": "1", "name": "都道府県" },
+        { "code": "2", "name": "市町村" },
+        { "code": "9", "name": "不明" }
+      ]
+    },
+    "reasonCode": {
+      "description": "災害危険区域の指定理由コード",
+      "codes": [
+        { "code": "1", "name": "急傾斜地崩壊" },
+        { "code": "2", "name": "地すべり" },
+        { "code": "3", "name": "土石流" },
+        { "code": "4", "name": "洪水" },
+        { "code": "5", "name": "高潮" },
+        { "code": "6", "name": "津波" },
+        { "code": "7", "name": "雪崩" },
+        { "code": "8", "name": "その他" },
+        { "code": "9", "name": "不明" }
+      ]
+    }
+  },
+  "publicationDate": "",
+  "generatedAt": "2026-07-01T01:39:00+09:00"
+}

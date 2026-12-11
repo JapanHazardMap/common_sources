@@ -1,0 +1,10 @@
+{
+  "publicationDate": "",
+  "generatedAt": "2026-06-30T17:32:00",
+  "codeLists": {
+    "AdministrativeAreaCode": {
+      "description": "全国地方公共団体コード（市区町村コード）",
+      "reference": "AdministrativeAreaCode.json"
+    }
+  }
+}

@@ -1,0 +1,154 @@
+{
+  "identifier": "W01",
+  "description": "ダム（W01）専用コードリスト",
+  "source": "MLIT KSJ",
+  "version": "2025",
+  "codeLists": {
+    "damType": {
+      "description": "ダム形式コード",
+      "codes": [
+        {
+          "code": "1",
+          "name": "アースダム"
+        },
+        {
+          "code": "2",
+          "name": "フィルダム"
+        },
+        {
+          "code": "3",
+          "name": "重力式コンクリートダム"
+        },
+        {
+          "code": "4",
+          "name": "中空重力式コンクリートダム"
+        },
+        {
+          "code": "5",
+          "name": "バットレスダム"
+        },
+        {
+          "code": "6",
+          "name": "アーチダム"
+        },
+        {
+          "code": "7",
+          "name": "ドームダム"
+        },
+        {
+          "code": "8",
+          "name": "マルチプルアーチダム"
+        },
+        {
+          "code": "9",
+          "name": "コンバインダム"
+        },
+        {
+          "code": "10",
+          "name": "ロックフィルダム"
+        },
+        {
+          "code": "11",
+          "name": "アスファルトフェイシングフィルダム"
+        },
+        {
+          "code": "12",
+          "name": "コンクリートフェイシングフィルダム"
+        },
+        {
+          "code": "13",
+          "name": "その他"
+        }
+      ]
+    },
+    "damPurpose": {
+      "description": "ダム目的コード",
+      "codes": [
+        {
+          "code": "1",
+          "name": "洪水調節"
+        },
+        {
+          "code": "2",
+          "name": "農業用水"
+        },
+        {
+          "code": "3",
+          "name": "上水道"
+        },
+        {
+          "code": "4",
+          "name": "工業用水"
+        },
+        {
+          "code": "5",
+          "name": "発電"
+        },
+        {
+          "code": "6",
+          "name": "消流雪用水"
+        },
+        {
+          "code": "7",
+          "name": "レクリエーション"
+        },
+        {
+          "code": "8",
+          "name": "その他"
+        }
+      ]
+    },
+    "damInstitution": {
+      "description": "ダム事業者コード",
+      "codes": [
+        {
+          "code": "1",
+          "name": "国土交通省"
+        },
+        {
+          "code": "2",
+          "name": "水資源機構"
+        },
+        {
+          "code": "3",
+          "name": "都道府県"
+        },
+        {
+          "code": "4",
+          "name": "市区町村"
+        },
+        {
+          "code": "5",
+          "name": "電力会社"
+        },
+        {
+          "code": "6",
+          "name": "土地改良区"
+        },
+        {
+          "code": "7",
+          "name": "その他"
+        }
+      ]
+    },
+    "locationAccuracy": {
+      "description": "位置情報精度コード",
+      "codes": [
+        {
+          "code": "1",
+          "name": "1/25,000 地形図"
+        },
+        {
+          "code": "2",
+          "name": "1/50,000 地形図"
+        },
+        {
+          "code": "3",
+          "name": "その他"
+        }
+      ]
+    }
+  },
+  "publicationDate": "",
+  "generatedAt": "2026-06-30T07:13:10.054Z"
+}

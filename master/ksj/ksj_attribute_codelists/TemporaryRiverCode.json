@@ -1,0 +1,32 @@
+{
+  "1199999901": {
+    "Name": "葛川放水路",
+    "waterSystemName": "荒川",
+    "administrator": "埼玉県"
+  },
+  "1199999902": {
+    "Name": "藤右衛門川放水路",
+    "administrator": "埼玉県",
+    "waterSystemName": "荒川"
+  },
+  "8303030000": {
+    "Name": "豊穂川",
+    "waterSystemName": "利根川",
+    "administrator": "栃木県"
+  },
+  "2399999901": {
+    "Name": "内津川放水路",
+    "waterSystemName": "庄内川",
+    "administrator": "愛知県"
+  },
+  "2799999901": {
+    "Name": "佐保川",
+    "waterSystemName": "淀川",
+    "administrator": "大阪府"
+  },
+  "4499999901": {
+    "riverName": "近広川",
+    "waterSystemName": "広瀬川",
+    "administrator": "大分県"
+  }
+}

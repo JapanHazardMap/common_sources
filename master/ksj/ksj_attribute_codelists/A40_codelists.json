@@ -1,0 +1,14 @@
+{
+  "identifier": "A40",
+  "description": "津波浸水想定（A40）専用コードリスト参照定義",
+  "source": "MLIT KSJ",
+  "version": "2024",
+  "codeLists": {
+    "prefectureCode": {
+      "description": "都道府県コード（共通コードリスト）",
+      "ref": "PrefectureCode.json"
+    }
+  },
+  "publicationDate": "",
+  "generatedAt": "2026-07-01T01:12:00.000Z"
+}

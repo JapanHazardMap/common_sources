@@ -1,0 +1,1 @@
+{"identifier":"P28","category":"地域","subCategory":"施設","dataName":"国・都道府県の機関","geometry":["ポイント"],"latestYear":2022,"publicationDate":"","fields":[{"name":"行政区域コード","code":"P28_001"},{"name":"国・都道府県の機関分類","code":"P28_002"},{"name":"名称","code":"P28_003"},{"name":"所在地","code":"P28_004"},{"name":"管理者コード","code":"P28_005"}]}

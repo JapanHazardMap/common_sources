@@ -1,0 +1,18 @@
+{
+  "identifier": "A52",
+  "description": "砂防指定地（A52）専用コードリスト参照定義",
+  "source": "MLIT KSJ",
+  "version": "2021",
+  "codeLists": {
+    "prefectureCode": {
+      "description": "都道府県コード（共通コードリスト）",
+      "ref": "PrefectureCode.json"
+    },
+    "municipalityCode": {
+      "description": "行政区域コード（共通コードリスト）",
+      "ref": "AdministrativeAreaCode.json"
+    }
+  },
+  "publicationDate": "",
+  "generatedAt": "2026-06-30T07:13:10.054Z"
+}

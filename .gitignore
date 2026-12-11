@@ -1,0 +1,36 @@
+# exampleOpenRepo/.gitignore
+# OS / IDE
+.DS_Store
+Thumbs.db
+Desktop.ini
+.vscode/
+.idea/
+node_modules/
+__pycache__/
+.venv/
+
+# Environment
+.env
+.env.*
+*.secret
+*.key
+
+# Temporary / Reports
+temporary/
+temp/
+tmp/
+cache/
+*.log
+*.bak
+*.backup
+FileList*.txt
+FileSummary*.txt
+
+# GIS Large Files (Hosted on GitHub Releases)
+*.pmtiles
+*.mbtiles
+*.geojson
+*.gpkg
+*.parquet
+*.topojson
+*.zips

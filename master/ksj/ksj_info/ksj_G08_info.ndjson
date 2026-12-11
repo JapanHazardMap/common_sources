@@ -1,0 +1,1 @@
+{"identifier":"G08","category":"国土（水・土地）","subCategory":"地形","dataName":"低位地帯","geometry":["ポリゴン"],"latestYear":2015,"publicationDate":"","fields":[{"name":"面積","code":"G08_001"},{"name":"最大浸水深","code":"G08_002"},{"name":"参照資料コード","code":"G08_003"}]}

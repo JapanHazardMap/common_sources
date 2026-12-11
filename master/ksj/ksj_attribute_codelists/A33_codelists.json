@@ -1,0 +1,38 @@
+{
+  "identifier": "A33",
+  "description": "土砂災害警戒区域（A33）専用コードリスト",
+  "source": "MLIT KSJ",
+  "version": "2025",
+  "codeLists": {
+    "phenomenonType": {
+      "description": "現象種別コード",
+      "codes": [
+        { "code": "1", "name": "急傾斜地の崩壊" },
+        { "code": "2", "name": "土石流" },
+        { "code": "3", "name": "地すべり" }
+      ]
+    },
+    "zoneType": {
+      "description": "区域区分コード",
+      "codes": [
+        { "code": "1", "name": "土砂災害警戒区域（イエローゾーン）" },
+        { "code": "2", "name": "土砂災害特別警戒区域（レッドゾーン）" },
+        { "code": "3", "name": "土砂災害警戒区域（指定前）" },
+        { "code": "4", "name": "土砂災害特別警戒区域（指定前）" }
+      ]
+    },
+    "prefectureCode": {
+      "description": "都道府県コード（共通コードリスト）",
+      "ref": "PrefectureCode.json"
+    },
+    "unspecifiedFlag": {
+      "description": "特別警戒区域未指定コード",
+      "codes": [
+        { "code": "0", "name": "特別警戒区域あり" },
+        { "code": "1", "name": "特別警戒区域未指定" }
+      ]
+    }
+  },
+  "publicationDate": "",
+  "generatedAt": "2026-07-01T01:32:00.000Z"
+}

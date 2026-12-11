@@ -1,0 +1,1 @@
+{"identifier":"N12","category":"交通","subCategory":"交通","dataName":"重要物流道路","geometry":["ライン"],"latestYear":2021,"publicationDate":"","fields":[{"name":"都道府県コード","code":"N12_001"},{"name":"区分","code":"N12_002"},{"name":"道路種別","code":"N12_003"},{"name":"路線名称","code":"N12_004"},{"name":"任意ID","code":"N12_005"},{"name":"枝ID","code":"N12_006"}]}

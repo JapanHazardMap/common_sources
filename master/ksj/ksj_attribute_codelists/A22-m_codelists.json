@@ -1,0 +1,31 @@
+{
+  "identifier": "A22-m",
+  "description": "豪雪地帯（気象データ等）コードリスト",
+  "source": "MLIT KSJ",
+  "version": "2021",
+  "publicationDate": "",
+  "generatedAt": "2026-06-30T07:13:10.054Z",
+  "codeLists": {
+    "positionAccuracy": {
+      "description": "位置特定レベル",
+      "codes": [
+        { "code": "1", "name": "高精度" },
+        { "code": "2", "name": "中精度" },
+        { "code": "3", "name": "低精度" }
+      ]
+    },
+    "administrativeAreaCode": {
+      "description": "行政区域コード（JIS X 0401 / 0402）",
+      "ref": "AdministrativeAreaCode.json"
+    },
+    "aggregationFlag": {
+      "description": "集計単位フラグ",
+      "codes": [
+        { "code": "1", "name": "旧市町村" },
+        { "code": "2", "name": "現市町村" },
+        { "code": "3", "name": "消防本部" },
+        { "code": "9", "name": "不明" }
+      ]
+    }
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "identifier": "N10",
+  "description": "緊急輸送道路（N10）専用コードリスト",
+  "source": "MLIT KSJ",
+  "version": "2024",
+  "codeLists": {
+    "prefectureCode": {
+      "description": "都道府県コード（共通コードリスト）",
+      "ref": "PrefectureCode.json"
+    },
+    "emergencyTransportRoadClassCode": {
+      "description": "緊急輸送道路区分コード",
+      "codes": [
+        { "code": "1", "name": "第1次緊急輸送道路" },
+        { "code": "2", "name": "第2次緊急輸送道路" },
+        { "code": "3", "name": "第3次緊急輸送道路" },
+        { "code": "9", "name": "区分なし" }
+      ]
+    },
+    "roadClassCode": {
+      "description": "道路種別コード",
+      "codes": [
+        { "code": "1", "name": "高速自動車国道" },
+        { "code": "2", "name": "一般国道" },
+        { "code": "3", "name": "都道府県道" },
+        { "code": "4", "name": "市区町村道" },
+        { "code": "9", "name": "その他" }
+      ]
+    }
+  },
+  "publicationDate": "",
+  "generatedAt": "2026-07-01T01:09:00.000Z"
+}

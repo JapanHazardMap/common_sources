@@ -1,0 +1,66 @@
+{
+  "identifier": "RiverSystemCode_85",
+  "description": "���n�R�[�h�i�����n�������ǊǓ��j",
+  "administrator": {
+    "code": "85",
+    "name": "�����n��������"
+  },
+  "source": "MLIT KSJ",
+  "version": "2025",
+  "codes": [
+    {
+      "code": "850501",
+      "name": "���쐅�n"
+    },
+    {
+      "code": "850502",
+      "name": "���{�쐅�n"
+    },
+    {
+      "code": "850503",
+      "name": "���쐅�n"
+    },
+    {
+      "code": "850504",
+      "name": "�e�쐅�n"
+    },
+    {
+      "code": "850505",
+      "name": "�V���쐅�n"
+    },
+    {
+      "code": "850506",
+      "name": "�L�쐅�n"
+    },
+    {
+      "code": "850507",
+      "name": "���쐅�n"
+    },
+    {
+      "code": "850508",
+      "name": "�����쐅�n"
+    },
+    {
+      "code": "850509",
+      "name": "�ؑ]�쐅�n"
+    },
+    {
+      "code": "850510",
+      "name": "�鎭�쐅�n"
+    },
+    {
+      "code": "850511",
+      "name": "�_�o�쐅�n"
+    },
+    {
+      "code": "850512",
+      "name": "���c�쐅�n"
+    },
+    {
+      "code": "850513",
+      "name": "�{�쐅�n"
+    }
+  ],
+  "publicationDate": "",
+  "generatedAt": "2026-06-30T07:13:10.054Z"
+}

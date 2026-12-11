@@ -1,0 +1,43 @@
+{
+  "identifier": "A53",
+  "description": "多段階浸水想定（A53）専用コードリスト",
+  "source": "MLIT KSJ",
+  "version": "2025",
+  "codeLists": {
+    "waterSystemCode": {
+      "description": "水系コード（全国の河川水系）",
+      "ref": [
+        "RiverSystemCodes/RiverSystemCode_81.json",
+        "RiverSystemCodes/RiverSystemCode_82.json",
+        "RiverSystemCodes/RiverSystemCode_83.json",
+        "RiverSystemCodes/RiverSystemCode_84.json",
+        "RiverSystemCodes/RiverSystemCode_85.json",
+        "RiverSystemCodes/RiverSystemCode_86.json",
+        "RiverSystemCodes/RiverSystemCode_87.json",
+        "RiverSystemCodes/RiverSystemCode_88.json",
+        "RiverSystemCodes/RiverSystemCode_89.json"
+      ]
+    },
+    "depthRank6": {
+      "description": "浸水深ランク（6段階）",
+      "codes": [
+        { "code": "1", "name": "0～0.5m未満（床下浸水）" },
+        { "code": "2", "name": "0.5～3.0m未満（1階浸水）" },
+        { "code": "3", "name": "3.0～5.0m未満（2階浸水）" },
+        { "code": "4", "name": "5.0～10.0m未満（2階水没）" },
+        { "code": "5", "name": "10.0～20.0m未満（津波基準水位）" },
+        { "code": "6", "name": "20.0m以上" }
+      ]
+    },
+    "depthRank3": {
+      "description": "浸水深ランク（3段階）",
+      "codes": [
+        { "code": "1", "name": "0～0.5m未満（浸水発生）" },
+        { "code": "2", "name": "0.5～3.0m未満（床上浸水）" },
+        { "code": "3", "name": "3.0m以上（1階軒下浸水）" }
+      ]
+    }
+  },
+  "publicationDate": "",
+  "generatedAt": "2026-07-01T00:31:00.000Z"
+}

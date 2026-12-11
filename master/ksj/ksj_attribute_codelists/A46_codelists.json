@@ -1,0 +1,26 @@
+{
+  "identifier": "A46",
+  "description": "地すべり防止区域（A46）専用コードリスト",
+  "source": "MLIT KSJ",
+  "version": "2021",
+  "codeLists": {
+    "prefectureCode": {
+      "description": "都道府県コード（JIS X 0401）",
+      "ref": "PrefectureCode.json"
+    },
+    "municipalityCode": {
+      "description": "行政区域コード（JIS X 0401 + JIS X 0402）",
+      "ref": "AdministrativeAreaCode.json"
+    },
+    "agencyCode": {
+      "description": "所管省庁コード",
+      "codes": [
+        { "code": "1", "name": "国土交通省" },
+        { "code": "2", "name": "農林水産省農村振興局" },
+        { "code": "3", "name": "林野庁" }
+      ]
+    }
+  },
+  "publicationDate": "",
+  "generatedAt": "2026-07-01T01:35:00.000Z"
+}

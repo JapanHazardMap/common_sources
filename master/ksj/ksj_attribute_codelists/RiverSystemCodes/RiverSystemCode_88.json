@@ -1,0 +1,46 @@
+{
+  "identifier": "RiverSystemCode_88",
+  "description": "���n�R�[�h�i�l���n�������ǊǓ��j",
+  "administrator": {
+    "code": "88",
+    "name": "�l���n��������"
+  },
+  "source": "MLIT KSJ",
+  "version": "2025",
+  "codes": [
+    {
+      "code": "880801",
+      "name": "�d�M�쐅�n"
+    },
+    {
+      "code": "880802",
+      "name": "�n�쐅�n"
+    },
+    {
+      "code": "880803",
+      "name": "�n�쐅�n"
+    },
+    {
+      "code": "880804",
+      "name": "�m���쐅�n"
+    },
+    {
+      "code": "880805",
+      "name": "�����쐅�n"
+    },
+    {
+      "code": "880806",
+      "name": "�߉�쐅�n"
+    },
+    {
+      "code": "880807",
+      "name": "�g��쐅�n"
+    },
+    {
+      "code": "880808",
+      "name": "�y��쐅�n"
+    }
+  ],
+  "publicationDate": "",
+  "generatedAt": "2026-06-30T07:13:10.054Z"
+}

@@ -1,0 +1,1 @@
+{"identifier":"L03-b","category":"国土（水・土地）","subCategory":"土地利用","dataName":"土地利用細分メッシュ","geometry":["ポリゴン"],"latestYear":2021,"publicationDate":"","fields":[{"name":"メッシュコード","code":"L03b_001"},{"name":"土地利用種別","code":"L03b_002"},{"name":"衛星写真撮影年月日","code":"L03b_003"}]}

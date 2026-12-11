@@ -1,0 +1,1 @@
+{"identifier":"W07","category":"国土（水・土地）","subCategory":"水域","dataName":"流域メッシュ","geometry":["ポリゴン"],"latestYear":2009,"publicationDate":"","fields":[{"name":"細分メッシュコード","code":"W07_001"},{"name":"水系域コード","code":"W07_002"},{"name":"河川コード","code":"W07_003"},{"name":"水系名","code":"W07_004"},{"name":"河川名","code":"W07_005"},{"name":"単位流域コード","code":"W07_006"}]}

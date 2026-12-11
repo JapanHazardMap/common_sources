@@ -1,0 +1,21 @@
+{
+  "identifier": "A22",
+  "description": "豪雪地帯（A22）専用コードリスト",
+  "source": "MLIT KSJ",
+  "version": "2016",
+  "codeLists": {
+    "municipalityCode": {
+      "description": "行政区域コード（都道府県コード＋市区町村コード）",
+      "ref": "AdministrativeAreaCode.json"
+    },
+    "heavySnowCategory": {
+      "description": "豪雪区分コード（豪雪地帯の分類区分）",
+      "codes": [
+        { "code": "1", "name": "豪雪地帯" },
+        { "code": "2", "name": "特別豪雪地帯" }
+      ]
+    }
+  },
+  "publicationDate": "",
+  "generatedAt": "2026-07-01T01:57:00+09:00"
+}

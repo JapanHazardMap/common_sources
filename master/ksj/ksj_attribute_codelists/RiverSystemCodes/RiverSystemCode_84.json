@@ -1,0 +1,62 @@
+{
+  "identifier": "RiverSystemCode_84",
+  "description": "���n�R�[�h�i�k���n�������ǊǓ��j",
+  "administrator": {
+    "code": "84",
+    "name": "�k���n��������"
+  },
+  "source": "MLIT KSJ",
+  "version": "2025",
+  "codes": [
+    {
+      "code": "840401",
+      "name": "�r�쐅�n"
+    },
+    {
+      "code": "840402",
+      "name": "�����쐅�n"
+    },
+    {
+      "code": "840403",
+      "name": "�M�Z�쐅�n"
+    },
+    {
+      "code": "840404",
+      "name": "�֐쐅�n"
+    },
+    {
+      "code": "840405",
+      "name": "�P�쐅�n"
+    },
+    {
+      "code": "840406",
+      "name": "�����쐅�n"
+    },
+    {
+      "code": "840407",
+      "name": "��莛�쐅�n"
+    },
+    {
+      "code": "840408",
+      "name": "�_�ʐ쐅�n"
+    },
+    {
+      "code": "840409",
+      "name": "���쐅�n"
+    },
+    {
+      "code": "840410",
+      "name": "����쐅�n"
+    },
+    {
+      "code": "840411",
+      "name": "���쐅�n"
+    },
+    {
+      "code": "840412",
+      "name": "��쐅�n"
+    }
+  ],
+  "publicationDate": "",
+  "generatedAt": "2026-06-30T07:13:10.054Z"
+}

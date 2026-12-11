@@ -1,0 +1,52 @@
+{
+  "identifier": "A56",
+  "description": "宅地造成等工事規制区域・特定盛土等規制区域（A56）専用コードリスト",
+  "source": "MLIT KSJ",
+  "version": "2024",
+  "codeLists": {
+    "regulationType": {
+      "description": "規制区域区分コード",
+      "codes": [
+        {
+          "code": "1",
+          "name": "宅地造成等工事規制区域"
+        },
+        {
+          "code": "2",
+          "name": "特定盛土等規制区域"
+        },
+        {
+          "code": "9",
+          "name": "記載なし"
+        }
+      ]
+    },
+    "designatingAuthority": {
+      "description": "指定主体区分コード",
+      "codes": [
+        {
+          "code": "A",
+          "name": "都道府県（B、Cを除く）"
+        },
+        {
+          "code": "B",
+          "name": "政令指定都市"
+        },
+        {
+          "code": "C",
+          "name": "中核市"
+        }
+      ]
+    },
+    "prefectureCode": {
+      "description": "都道府県コード（共通コードリスト）",
+      "ref": "PrefectureCode.json"
+    },
+    "municipalityCode": {
+      "description": "行政区域コード（共通コードリスト）",
+      "ref": "AdministrativeAreaCode.json"
+    }
+  },
+  "publicationDate": "",
+  "generatedAt": "2026-06-30T07:13:10.054Z"
+}

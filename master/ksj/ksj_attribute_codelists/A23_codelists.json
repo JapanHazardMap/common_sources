@@ -1,0 +1,27 @@
+{
+  "identifier": "A23",
+  "description": "特殊土壌地帯（A23）専用コードリスト",
+  "source": "MLIT KSJ",
+  "version": "2021",
+  "codeLists": {
+    "soilCategory": {
+      "description": "特殊土壌区分コード",
+      "codes": [
+        { "code": "01", "name": "泥炭地帯" },
+        { "code": "02", "name": "腐植土壌地帯" },
+        { "code": "03", "name": "黒ボク土壌地帯" },
+        { "code": "04", "name": "赤黄色土壌地帯" },
+        { "code": "05", "name": "褐色森林土壌地帯" },
+        { "code": "06", "name": "灰色低地土壌地帯" },
+        { "code": "07", "name": "砂丘地帯" },
+        { "code": "08", "name": "その他特殊土壌地帯" }
+      ]
+    },
+    "municipalityCode": {
+      "description": "行政区域コード（共通コードリスト）",
+      "ref": "AdministrativeAreaCode.json"
+    }
+  },
+  "publicationDate": "",
+  "generatedAt": "2026-07-01T01:04:00.000Z"
+}

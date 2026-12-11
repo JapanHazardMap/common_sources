@@ -1,0 +1,66 @@
+{
+  "identifier": "A30b",
+  "description": "竜巻等の突風データ（A30b）専用コードリスト",
+  "source": "MLIT KSJ",
+  "version": "2021",
+  "codeLists": {
+    "tornadoType": {
+      "description": "竜巻・ダウンバースト区別コード",
+      "codes": [
+        { "code": "1", "name": "竜巻" },
+        { "code": "2", "name": "ダウンバースト" },
+        { "code": "9", "name": "不明" }
+      ]
+    },
+    "fujitaScale": {
+      "description": "藤田スケール（Fスケール）",
+      "codes": [
+        { "code": "F0", "name": "弱い（Light）" },
+        { "code": "F1", "name": "中程度（Moderate）" },
+        { "code": "F2", "name": "かなり強い（Considerable）" },
+        { "code": "F3", "name": "激しい（Severe）" },
+        { "code": "F4", "name": "甚大（Devastating）" },
+        { "code": "F5", "name": "壊滅的（Incredible）" }
+      ]
+    },
+    "direction": {
+      "description": "移動方向コード",
+      "codes": [
+        { "code": "N", "name": "北" },
+        { "code": "NE", "name": "北東" },
+        { "code": "E", "name": "東" },
+        { "code": "SE", "name": "南東" },
+        { "code": "S", "name": "南" },
+        { "code": "SW", "name": "南西" },
+        { "code": "W", "name": "西" },
+        { "code": "NW", "name": "北西" }
+      ]
+    },
+    "rotation": {
+      "description": "回転方向コード",
+      "codes": [
+        { "code": "CW", "name": "時計回り" },
+        { "code": "CCW", "name": "反時計回り" },
+        { "code": "N/A", "name": "不明" }
+      ]
+    },
+    "locationType": {
+      "description": "発生地点区別コード",
+      "codes": [
+        { "code": "1", "name": "発生地点" },
+        { "code": "2", "name": "消滅地点" },
+        { "code": "9", "name": "不明" }
+      ]
+    },
+    "synoptic": {
+      "description": "総観場コード",
+      "codes": [
+        { "code": "1", "name": "総観場1" },
+        { "code": "2", "name": "総観場2" },
+        { "code": "3", "name": "総観場3" }
+      ]
+    }
+  },
+  "publicationDate": "",
+  "generatedAt": "2026-07-01T00:57:00.000Z"
+}

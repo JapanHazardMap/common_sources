@@ -1,0 +1,1 @@
+{"identifier":"P30","category":"地域","subCategory":"施設","dataName":"郵便局","geometry":["ポイント"],"latestYear":2013,"publicationDate":"","fields":[{"name":"行政区域コード","code":"P30_001"},{"name":"公共施設大分類","code":"P30_002"},{"name":"公共施設小分類","code":"P30_003"},{"name":"郵便局分類","code":"P30_004"},{"name":"名称","code":"P30_005"},{"name":"所在地","code":"P30_006"},{"name":"管理者コード","code":"P30_007"}]}

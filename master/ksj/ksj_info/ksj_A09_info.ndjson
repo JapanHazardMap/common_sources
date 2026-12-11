@@ -1,0 +1,1 @@
+{"identifier":"A09","category":"政策区域","subCategory":"都市計画決定情報","dataName":"都市地域","geometry":["ポリゴン"],"latestYear":2018,"publicationDate":"","fields":[{"name":"都道府県コード","code":"prefec_cd"},{"name":"市区町村コード","code":"area_cd"},{"name":"都市地域区分コード","code":"layer_no"}]}

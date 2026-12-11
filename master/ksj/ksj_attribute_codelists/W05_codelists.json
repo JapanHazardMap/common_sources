@@ -1,0 +1,106 @@
+{
+  "identifier": "W05",
+  "description": "河川（流路・河川端点）専用コードリスト",
+  "source": "MLIT KSJ",
+  "version": "2025",
+  "codeLists": {
+    "waterSystemCode": {
+      "description": "水系域コード（河川コード上位6桁）",
+      "ref": [
+        "RiverSystemCodes/RiverSystemCode_81.json",
+        "RiverSystemCodes/RiverSystemCode_82.json",
+        "RiverSystemCodes/RiverSystemCode_83.json",
+        "RiverSystemCodes/RiverSystemCode_84.json",
+        "RiverSystemCodes/RiverSystemCode_85.json",
+        "RiverSystemCodes/RiverSystemCode_86.json",
+        "RiverSystemCodes/RiverSystemCode_87.json",
+        "RiverSystemCodes/RiverSystemCode_88.json",
+        "RiverSystemCodes/RiverSystemCode_89.json"
+      ]
+    },
+    "riverCode": {
+      "description": "河川コード（10桁）",
+      "example": "8101010001（例：天塩川）"
+    },
+    "sectionType": {
+      "description": "河川管理区間の区分",
+      "codes": [
+        {
+          "code": "1",
+          "name": "1級直轄区間"
+        },
+        {
+          "code": "2",
+          "name": "1級指定区間"
+        },
+        {
+          "code": "3",
+          "name": "2級河川区間"
+        },
+        {
+          "code": "4",
+          "name": "指定区間外"
+        },
+        {
+          "code": "5",
+          "name": "1級直轄区間（湖沼区間）"
+        },
+        {
+          "code": "6",
+          "name": "1級指定区間（湖沼区間）"
+        },
+        {
+          "code": "7",
+          "name": "2級河川区間（湖沼区間）"
+        },
+        {
+          "code": "8",
+          "name": "指定区間外（湖沼区間）"
+        },
+        {
+          "code": "0",
+          "name": "不明"
+        }
+      ]
+    },
+    "originalDataType": {
+      "description": "流路作成・更新の元となった原典資料",
+      "codes": [
+        {
+          "code": "1",
+          "name": "河川基盤地図2500"
+        },
+        {
+          "code": "2",
+          "name": "河川基盤地図25000"
+        },
+        {
+          "code": "3",
+          "name": "数値地図25000空間データ基盤"
+        },
+        {
+          "code": "4",
+          "name": "管内図（縮尺50000以下）"
+        },
+        {
+          "code": "5",
+          "name": "管内図（縮尺50000を超える）"
+        },
+        {
+          "code": "6",
+          "name": "数値地図25000（地図画像）"
+        },
+        {
+          "code": "7",
+          "name": "その他"
+        },
+        {
+          "code": "0",
+          "name": "不明"
+        }
+      ]
+    }
+  },
+  "publicationDate": "",
+  "generatedAt": "2026-06-30T07:13:10.054Z"
+}
